@@ -1,0 +1,7 @@
+/myenv
+/tests
+/build
+/dist
+*.spec
+/other_files
+/__pycache__
